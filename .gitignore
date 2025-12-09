@@ -9,4 +9,3 @@ override.tf.json
 *_override.tf.json
 .terragrunt-cache/
 inital_jenkins_pwd.txt
-vaultkey.txt
