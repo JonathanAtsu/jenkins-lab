@@ -1,0 +1,5 @@
+Unseal Key 1: 4PpQlzAwN4F2uXfdQqmqHrgkLP5RX26LCbcZJdF4UJA=
+Initial Root Token: hvs.mUTMEIPcaQaLnduuEqKysIeG
+Use the role ID and secret ID to allow Jenkins to authenticate with Vault.
+Role ID: f986b948-45f3-a127-a85c-dac05002fc19
+Secret ID: 76ef4c45-b0e5-4054-14ae-7f0a78d1ceca
